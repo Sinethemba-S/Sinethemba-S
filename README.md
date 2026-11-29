@@ -16,17 +16,17 @@ I am an aspiring Software Developer passionate about backend logic, clean archit
 ### 📌 Featured Assessment Projects (1st Year)
 
 #### Integrated & Summative Projects
-* **[SmartSpend Monthly Budget Tracker](https://github.com):** A personal finance console tool calculating expense balances and financial risk thresholds using modular methods and conditional logic.
-* **[Console Tic-Tac-Toe Game Engine](https://github.com):** A single-player vs. AI game integrating a `3x3` grid, multithreaded move delays, object serialization, file score logging, and JDBC simulation.
-* **[Reusable Fibonacci Utility](https://github.com):** An extensible sequence-generation library demonstrating method overloading/overriding, custom exceptions, and JVM class-loading awareness.
+* **[SmartSpend Monthly Budget Tracker](https://github.com/Sinethemba-S/SA1-Q3.java-monthly-budget-tracker):** A personal finance console tool calculating expense balances and financial risk thresholds using modular methods and conditional logic.
+* **[Console Tic-Tac-Toe Game Engine](https://github.com/Sinethemba-S/SA1_Q2_java-tic-tac-toe-engine):** A single-player vs. AI game integrating a `3x3` grid, multithreaded move delays, object serialization, file score logging, and JDBC simulation.
+* **[Reusable Fibonacci Utility](https://github.com/Sinethemba-S/SA1_Q1_java-fibonacci-utility):** An extensible sequence-generation library demonstrating method overloading/overriding, custom exceptions, and JVM class-loading awareness.
 
 #### Core Systems Development Assessments
-* **[Multithreaded Temperature Converter](https://github.com):** Converts Celsius to Fahrenheit while concurrently writing history logs to `temperatures.txt` and persisting records via JDBC.
-* **[Polymorphic Shape Calculator](https://github.com):** Evaluates `Circle` and `Cylinder` geometry inside a generic `ArrayList<Circle>` with custom dimension validation exceptions.
-* **[Palindrome Checker Application](https://github.com):** Sanitizes and validates words/sentences while contrasting `String`, `StringBuffer`, and `StringBuilder` memory behavior.
-* **[Console To-Do List Manager](https://github.com):** A CLI task tracker powered by parallel arrays, custom `TaskPriority` enums, keyword search, and nested input validation loops.
-* **[Vehicle OOP Hierarchy Demo](https://github.com):** Models parent-child vehicle inheritance, `@Override` output formatting, and strict field encapsulation.
-* **[Java Text-Processing Utility](https://github.com):** A modular string-editing utility utilizing `StringBuilder` mutations, custom packages, and `super` constructor chaining.
+* **[Multithreaded Temperature Converter](https://github.com/Sinethemba-S/FA3.Q3.java-multithreaded-temp-converter):** Converts Celsius to Fahrenheit while concurrently writing history logs to `temperatures.txt` and persisting records via JDBC.
+* **[Polymorphic Shape Calculator](https://github.com/Sinethemba-S/FA3.Q2.java-polymorphic-shape-calculator):** Evaluates `Circle` and `Cylinder` geometry inside a generic `ArrayList<Circle>` with custom dimension validation exceptions.
+* **[Palindrome Checker Application](https://github.com/Sinethemba-S/FA3.Q1.java-palindrome-checker):** Sanitizes and validates words/sentences while contrasting `String`, `StringBuffer`, and `StringBuilder` memory behavior.
+* **[Console To-Do List Manager](https://github.com/Sinethemba-S/FA2-Q2-java-console-todo-list):** A CLI task tracker powered by parallel arrays, custom `TaskPriority` enums, keyword search, and nested input validation loops.
+* **[Vehicle OOP Hierarchy Demo](https://github.com/Sinethemba-S/FA2-Q3-java-vehicle-oop-demo):** Models parent-child vehicle inheritance, `@Override` output formatting, and strict field encapsulation.
+* **[Java Text-Processing Utility](https://github.com/Sinethemba-S/FA2-Q1-java-text-processing-utility):** A modular string-editing utility utilizing `StringBuilder` mutations, custom packages, and `super` constructor chaining.
 
 ---
 
